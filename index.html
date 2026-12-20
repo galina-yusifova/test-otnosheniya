@@ -1,0 +1,401 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Насколько здоровы ваши отношения</title>
+<meta name="description" content="20 коротких утверждений, 4 минуты. Тест психолога Галины Юсифовой: какой сценарий повторяется в ваших отношениях и из какой детской травмы он растет.">
+<meta name="robots" content="noindex">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Насколько здоровы ваши отношения">
+<meta property="og:description" content="Тест психолога Галины Юсифовой: 4 минуты, и вы увидите, какой сценарий повторяется в ваших отношениях.">
+<meta property="og:image" content="https://galina-yusifova.github.io/test-otnosheniya/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://galina-yusifova.github.io/test-otnosheniya/">
+<meta name="theme-color" content="#F6F0EA">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#F6F0EA; --card:#FFFDFB; --ink:#3A2A2F; --muted:#7D6B70;
+    --accent:#8A4F5E; --accent-soft:#EFDDE1; --line:#E7DAD3; --sage:#9BAE9A; --warn:#B5654A; --warn-soft:#F6E3DA;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{background:var(--bg)}
+  body{font-family:Manrope,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--ink);
+    font-size:17px;line-height:1.5;-webkit-font-smoothing:antialiased;min-height:100vh}
+  .wrap{max-width:520px;margin:0 auto;padding:24px 16px 40px}
+  h1,h2,h3{font-family:Lora,Georgia,serif;font-weight:600;line-height:1.25}
+  .screen{display:none}
+  .screen.on{display:block;animation:fade .25s ease}
+  @keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:28px 22px;margin-bottom:14px}
+  .kicker{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);font-weight:600}
+  .cover h1{font-size:30px;margin:14px 0 14px}
+  .cover p{color:var(--muted);margin-bottom:10px}
+  .meta{display:flex;gap:10px;flex-wrap:wrap;margin:20px 0 26px}
+  .pill{background:var(--accent-soft);color:var(--accent);border-radius:999px;padding:6px 14px;font-size:14px;font-weight:600}
+  .btn{display:block;width:100%;min-height:54px;border:0;border-radius:14px;background:var(--accent);color:#fff;
+    font:600 17px Manrope,system-ui,sans-serif;cursor:pointer;padding:14px 18px;text-align:center;text-decoration:none}
+  .btn:active{transform:scale(.99)}
+  .btn.ghost{background:transparent;color:var(--accent);border:1.5px solid var(--accent)}
+  .author{display:flex;align-items:center;gap:12px;margin-top:22px;color:var(--muted);font-size:15px}
+  .mono{width:44px;height:44px;border-radius:50%;background:var(--accent-soft);color:var(--accent);
+    display:flex;align-items:center;justify-content:center;font-family:Lora,serif;font-weight:600;font-size:18px;flex:none}
+  .top{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px;min-height:44px}
+  .back{background:none;border:0;color:var(--muted);font:500 15px Manrope,sans-serif;cursor:pointer;padding:10px 4px;min-height:44px}
+  .count{color:var(--muted);font-size:14px}
+  .bar{height:6px;background:var(--line);border-radius:6px;overflow:hidden;margin-bottom:22px}
+  .bar i{display:block;height:100%;background:var(--accent);border-radius:6px;transition:width .3s}
+  .q .hint{color:var(--muted);font-size:14px;margin-bottom:8px}
+  .q h2{font-size:23px;margin-bottom:22px;min-height:3.75em}
+  .opts{display:flex;flex-direction:column;gap:10px}
+  .opt{display:block;width:100%;min-height:56px;text-align:left;background:var(--card);border:1.5px solid var(--line);
+    border-radius:14px;padding:14px 16px;font:500 16px/1.4 Manrope,system-ui,sans-serif;color:var(--ink);cursor:pointer}
+  .opt:hover{border-color:#CFB6BD}
+  .opt.sel{border-color:var(--accent);background:var(--accent-soft)}
+  .calc{text-align:center;padding-top:80px}
+  .calc h2{font-size:24px;margin:22px 0 8px}
+  .calc p{color:var(--muted)}
+  .dots{display:flex;gap:8px;justify-content:center}
+  .dots i{width:10px;height:10px;border-radius:50%;background:var(--accent);opacity:.3;animation:blink 1.2s infinite}
+  .dots i:nth-child(2){animation-delay:.2s}.dots i:nth-child(3){animation-delay:.4s}
+  @keyframes blink{50%{opacity:1}}
+  .res h1{font-size:27px;margin:10px 0 14px}
+  .res h2{font-size:24px;margin:8px 0 4px}
+  .slogan{font-family:Lora,serif;font-size:19px;color:var(--accent);margin-bottom:12px}
+  .res h3{font-size:19px;margin:24px 0 10px}
+  .res p{margin-bottom:10px}
+  .res ul{list-style:none;display:flex;flex-direction:column;gap:9px}
+  .res li{position:relative;padding-left:22px}
+  .res li:before{content:"";position:absolute;left:4px;top:.62em;width:7px;height:7px;border-radius:50%;background:var(--sage)}
+  .steps li:before{background:var(--accent)}
+  .marked li:before{background:var(--accent)}
+  .pct{font-family:Lora,serif;font-size:44px;color:var(--accent);line-height:1}
+  .pct small{font-size:16px;color:var(--muted);font-family:Manrope,sans-serif;margin-left:8px}
+  .gauge{position:relative;height:12px;border-radius:12px;margin:16px 0 8px;
+    background:linear-gradient(90deg,#9BAE9A 0%,#9BAE9A 15%,#D9A87E 15%,#D9A87E 50%,#8A4F5E 50%,#8A4F5E 100%)}
+  .pin{position:absolute;top:-5px;left:0;width:4px;height:22px;border-radius:3px;background:var(--ink);transition:left 1s ease}
+  .gl{display:flex;justify-content:space-between;font-size:13px;color:var(--muted);gap:8px}
+  .gl span:nth-child(2){text-align:center}.gl span:nth-child(3){text-align:right}
+  .trauma{background:var(--accent-soft);border-radius:14px;padding:14px 16px;margin-top:6px}
+  .trauma b{color:var(--accent)}
+  .flag{background:var(--warn-soft);border:1px solid #EBC9B9}
+  .flag .kicker{color:var(--warn)}
+  .chart{display:flex;flex-direction:column;gap:12px;margin-top:6px}
+  .row .lbl{display:flex;justify-content:space-between;gap:10px;font-size:15px;margin-bottom:5px}
+  .row .lbl b{font-weight:600}
+  .track{height:10px;background:var(--line);border-radius:10px;overflow:hidden}
+  .track i{display:block;height:100%;background:#C9A8B1;border-radius:10px;width:0;transition:width .8s ease}
+  .row.main .track i{background:var(--accent)}
+  .note{background:var(--accent-soft);border-radius:16px;padding:18px;margin:4px 0 18px}
+  .note p:last-child{margin-bottom:0}
+  .actions{display:flex;flex-direction:column;gap:10px;margin-top:8px}
+  .small{font-size:14px;color:var(--muted);margin-top:18px}
+  .toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:#fff;
+    padding:10px 16px;border-radius:10px;font-size:14px;opacity:0;transition:opacity .2s;pointer-events:none}
+  .toast.on{opacity:1}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <section class="screen cover" id="s-cover">
+    <div class="card">
+      <div class="kicker">Тест психолога</div>
+      <h1>Насколько здоровы ваши отношения</h1>
+      <p>Узнаете, какой сценарий повторяется в ваших отношениях, что он у вас забирает и из какой детской травмы растет.</p>
+      <p>Отвечайте про нынешние отношения. Если сейчас вы не в паре, про последние. Выбирайте то, как бывает на самом деле, а не как «правильно».</p>
+      <div class="meta"><span class="pill">20 утверждений</span><span class="pill">4 минуты</span><span class="pill">результат сразу</span></div>
+      <button class="btn" id="start">Пройти тест</button>
+      <div class="author"><div class="mono">Г</div><div>Галина Юсифова, клинический психолог</div></div>
+    </div>
+  </section>
+
+  <section class="screen q" id="s-q">
+    <div class="top">
+      <button class="back" id="back">&larr; Назад</button>
+      <span class="count" id="count"></span>
+    </div>
+    <div class="bar"><i id="barfill"></i></div>
+    <div class="hint">Насколько это про вас?</div>
+    <h2 id="qtext"></h2>
+    <div class="opts" id="opts"></div>
+  </section>
+
+  <section class="screen calc" id="s-calc">
+    <div class="dots"><i></i><i></i><i></i></div>
+    <h2>Смотрим на ваши ответы</h2>
+    <p>Собираем, какой сценарий повторяется чаще всего</p>
+  </section>
+
+  <section class="screen res" id="s-res">
+    <div class="card">
+      <div class="kicker">Ваш результат</div>
+      <h1 id="v-title"></h1>
+      <div class="pct"><span id="v-pct">0</span>%<small>нездоровых реакций</small></div>
+      <div class="gauge"><span class="pin" id="pin"></span></div>
+      <div class="gl"><span>здоровые</span><span>есть звоночки</span><span>сценарий управляет</span></div>
+      <p id="v-text" style="margin-top:18px"></p>
+    </div>
+
+    <div class="card" id="c-main"></div>
+    <div class="card" id="c-second" style="display:none"></div>
+
+    <div class="card flag" id="c-flag" style="display:none">
+      <div class="kicker">Отдельно обратите внимание</div>
+      <h2>Это уже серьезный звоночек</h2>
+      <p style="margin-top:10px">Вы отметили:</p>
+      <ul class="marked" id="flag-list"></ul>
+      <p style="margin-top:14px">Если после разговоров виноватой всегда оказываетесь вы, а в своей памяти вы начинаете сомневаться, так может проявляться психологическое давление. Если в молчании вам спокойнее, чем рядом с ним, рядом с ним вам давно небезопасно.</p>
+      <p>Это важно разобрать со специалистом, а не терпеть одной.</p>
+    </div>
+
+    <div class="card">
+      <h3 style="margin-top:0">Все пять сценариев у вас</h3>
+      <p class="count" style="margin-bottom:12px">Обычно выражено несколько. Второй и третий по силе тоже о вас.</p>
+      <div class="chart" id="chart"></div>
+    </div>
+
+    <div class="card">
+      <div class="note">
+        <p><b>Это не приговор.</b> То, чего не хватило, можно добрать во взрослом возрасте. Сценарий, который вы заметили, уже можно менять.</p>
+        <p>Хотите понять, как это работает именно у вас? Заполните короткую анкету на первичную диагностику. По ней я пойму, что происходит в вашей ситуации, и свяжусь с вами лично.</p>
+        <p>Не оставайтесь с этим одни. Анкета - безопасный первый шаг.</p>
+      </div>
+      <div class="actions">
+        <a class="btn" id="cta" href="https://forms.yandex.ru/u/6ad07793902902ba9846a826?utm_source=inst&amp;utm_medium=test&amp;utm_campaign=test_otnosheniya" target="_blank" rel="noopener">Заполнить анкету</a>
+        <p class="count" style="margin:14px 0 4px">А в Telegram-канале я пишу о том, как детский опыт проявляется в отношениях, и даю упражнения.</p>
+        <a class="btn ghost" id="cta-tg" href="https://t.me/+omoZTARnqMthNDc6" target="_blank" rel="noopener">Перейти в канал Галины</a>
+        <button class="btn ghost" id="share">Поделиться тестом</button>
+        <button class="btn ghost" id="again">Пройти заново</button>
+      </div>
+      <p class="small">Тест помогает заметить свои реакции. Диагноз ставит только специалист на личной встрече.</p>
+    </div>
+  </section>
+
+</div>
+<div class="toast" id="toast">Ссылка скопирована</div>
+
+<script>
+// Статистика: общая Google-таблица «Тест детские травмы - ответы». Строки этого теста помечены «[отношения]» в колонке «Результат». Пусто = ничего не отправляется.
+var STATS_WEBHOOK = 'https://script.google.com/macros/s/AKfycbxzGoE6VRrI006ev7m6fSuK80-aNjeSzmPIB3mxReh6BzVqSAInNEQdwnCtXBtKzF6UwQ/exec';
+// Анкета на первичную диагностику; utm_content = травма_уровень, utm_term = откуда пришли (src)
+var ANKETA = 'https://forms.yandex.ru/u/6ad07793902902ba9846a826?utm_source=inst&utm_medium=test&utm_campaign=test_otnosheniya';
+var STORE = 'test-otnosheniya-v1';
+
+// Сценарии: P - покинутого, U - униженного, R - предательства, O - отвергнутого, N - несправедливости
+// F - тревожные звоночки (давление), G - общие. F и G идут только в общий процент.
+var ORDER = ['P','U','R','O','N'];
+var UTM_KEY = {O:'otvergnutogo', P:'pokinutogo', U:'unizhennogo', R:'predatelstva', N:'nespravedlivosti'};
+var LEVEL_KEY = ['zdorovye','zvonochki','upravlyaet'];
+
+var Q = [
+ ['P','Если он долго не отвечает, я ничем не могу заняться, пока не напишет'],
+ ['U','Мне сложно сказать, чего я хочу. Проще подстроиться под него'],
+ ['O','В ссоре я замолкаю и ухожу в себя'],
+ ['R','Мне проще сделать самой, чем довериться и ждать, как сделает он'],
+ ['N','Я прошу о помощи, только когда уже совсем не справляюсь'],
+ ['G','Мы ссоримся из-за одного и того же, и ничего не меняется'],
+ ['P','Мне нужно часто слышать, что он меня любит. Иначе становится тревожно'],
+ ['U','После ссоры я извиняюсь первой, даже если не считаю себя виноватой'],
+ ['F','После разговора с ним я чувствую себя виноватой, хотя начинала с его поступка'],
+ ['O','Когда становится очень близко, мне хочется отдалиться или найти, к чему придраться'],
+ ['R','Я проверяю, где он и с кем, и спокойнее мне от этого не становится'],
+ ['N','Мне трудно показать ему, что мне плохо или страшно'],
+ ['U','Я отдыхаю, только когда всем вокруг хорошо и все дела сделаны'],
+ ['G','Я замечаю, что повторяю сценарий прошлых отношений или отношений родителей'],
+ ['P','Я соглашаюсь на то, что мне не подходит, лишь бы он не ушел'],
+ ['O','О своих чувствах молчу: все равно не поймут'],
+ ['F','Я начала сомневаться в своей памяти: «может, правда так не было?»'],
+ ['R','Даже когда все хорошо, я жду, что меня обманут'],
+ ['N','За ошибки в отношениях я ругаю себя жестче, чем его'],
+ ['F','Рядом с ним я напряжена и подбираю слова, чтобы не вызвать его реакцию']
+];
+var ANS = [['Да, это про меня',2],['Бывает',1],['Нет',0]];
+
+var R = {
+ P:{name:'Тревожная привязанность', slogan:'Только не уходи', trauma:'покинутого',
+  core:'Вы живете его ответами и настроением. Ради близости готовы отказаться от себя, а спокойно рядом с ним все равно не становится.',
+  take:'Спокойствие и вас саму. Свои желания вы откладываете, чтобы не потерять его.',
+  origin:'Часто так бывает, если в детстве чувства ребенка не замечали и он много оставался один. Не хватило того, чтобы услышали. Ваш самый большой страх - что вы никому не нужны.',
+  steps:['Когда хочется написать пятое сообщение, запишите на бумаге, что чувствуете, и подождите 30 минут.','Запланируйте один вечер на неделе только для себя.','Спросите себя: «Чего я хочу сейчас, если отложить его на минуту?»']},
+ U:{name:'Растворение в партнере', slogan:'Сначала все, потом я', trauma:'униженного',
+  core:'Вы удобная: подстраиваетесь, уступаете, берете вину на себя. Снаружи мир, а внутри копятся усталость и обида.',
+  take:'Ваши желания и силы. Вы живете его планами, а злость остается внутри.',
+  origin:'Часто так бывает, если в детстве все решали за ребенка: что надеть, с кем дружить, куда поступать. Не хватило доверия. Хотеть для себя до сих пор кажется стыдным.',
+  steps:['Сегодня одно «нет» без длинных объяснений.','20 минут отдыха, которые не нужно заслуживать.','Скажите близкому одно желание, начиная со слов «я хочу».']},
+ R:{name:'Контроль вместо доверия', slogan:'Все держу под контролем', trauma:'предательства',
+  core:'Доверять страшно, поэтому вы все решаете и проверяете сами. Контроль похож на заботу, но внутри живет страх, что подведут.',
+  take:'Доверие и отдых. Вы держите все, и расслабиться рядом с ним не получается.',
+  origin:'Часто так бывает, если ребенок рано стал опорой для мамы или семьи. Не хватило права быть ребенком.',
+  steps:['Отдайте одно дело другому человеку и оставьте результат таким, какой получится.','Вместо проверки спросите словами: «Мне тревожно. Расскажи, как у тебя дела».','Заметьте, что держится и без вашего контроля.']},
+ O:{name:'Близость на расстоянии', slogan:'Проще уйти первой', trauma:'отвергнутого',
+  core:'Когда становится близко, вам хочется исчезнуть. Так безопаснее: если уйти первой, никто не оттолкнет.',
+  take:'Близость. Когда становится тепло, вы отдаляетесь, и вам снова одиноко рядом с ним.',
+  origin:'Часто так бывает, если в детстве любовь была непредсказуемой: то обнимали, то кричали. Ребенок учится быть незаметным и не ждать хорошего. Не хватило предсказуемости.',
+  steps:['Когда захочется выйти из разговора, останьтесь еще на 5 минут.','Скажите одну фразу о себе: «Мне сейчас важно...».','Заметьте, что после этого ничего страшного не случилось.']},
+ N:{name:'Сильная и одна', slogan:'Я справлюсь сама', trauma:'несправедливости',
+  core:'Ошибаться и показывать слабость для вас под запретом. Снаружи вы спокойная и безупречная, внутри строгий критик.',
+  take:'Поддержку. Вы сильная для всех, а прислониться вам не к кому.',
+  origin:'Часто так бывает, если в детстве критиковали за каждую ошибку и хвалили только за результат. Не хватило принятия.',
+  steps:['Сделайте одно дело «на 7 из 10» и оставьте так.','Скажите близкому человеку: «Мне сейчас тяжело».','Когда ругаете себя, спросите: «Я бы сказала так подруге?»']}
+};
+
+var LEVELS = [
+ {title:'Ваши отношения в целом здоровые',
+  text:'Такой результат у немногих. Вы умеете говорить о себе и не теряете себя рядом с партнером. Но даже в здоровых отношениях есть место, где тонко. Посмотрите его ниже.'},
+ {title:'В ваших отношениях есть нездоровый сценарий',
+  text:'Он не кричит, но тихо решает за вас: где промолчать, где уступить, где проверить. Ниже сценарий, который проявляется у вас сильнее всего, и детская травма, из которой он растет.'},
+ {title:'Нездоровый сценарий управляет вашими отношениями',
+  text:'Вы держите это давно, и сил уходит много. Это нормальная реакция на ненормальную ситуацию, которую вы когда-то пережили. Ниже ваш ведущий сценарий и детская травма, из которой он растет.'}
+];
+
+// ---------- состояние ----------
+function load(){ try{ return JSON.parse(localStorage.getItem(STORE)) || null; }catch(e){ return null; } }
+function save(){ try{ localStorage.setItem(STORE, JSON.stringify(st)); }catch(e){} }
+function sid(){ return Date.now().toString(36) + Math.random().toString(36).slice(2,8); }
+function fresh(started){ return {answers:[], idx:0, started:!!started, done:false, sid:sid(), sent:false}; }
+function getSrc(){ try{ return new URLSearchParams(location.search).get('src') || 'direct'; }catch(e){ return 'direct'; } }
+var st = load() || fresh(false);
+if(st.answers.length > Q.length) st = fresh(false);
+var SRC = getSrc();
+
+function $(id){ return document.getElementById(id); }
+function show(id){
+  ['s-cover','s-q','s-calc','s-res'].forEach(function(s){ $(s).classList.toggle('on', s===id); });
+  window.scrollTo(0,0);
+}
+
+// ---------- подсчет ----------
+function calc(a){
+  var s = {P:0,U:0,R:0,O:0,N:0}, yes = {P:0,U:0,R:0,O:0,N:0}, total = 0, last = {};
+  Q.forEach(function(q,i){
+    var v = a[i] || 0; total += v;
+    if(s.hasOwnProperty(q[0])){ s[q[0]] += v; if(v===2) yes[q[0]]++; if(v>0) last[q[0]] = i; }
+  });
+  var pct = Math.round(total / (Q.length*2) * 100);
+  var level = pct < 15 ? 0 : (pct < 50 ? 1 : 2);
+  // ведущий: больше баллов -> больше «да» -> позже отмечен
+  var order = ORDER.slice().sort(function(x,y){
+    return (s[y]-s[x]) || (yes[y]-yes[x]) || ((last[y]==null?-1:last[y]) - (last[x]==null?-1:last[x]));
+  });
+  var flags = Q.map(function(q,i){ return (q[0]==='F' && a[i]===2) ? q[1] : null; }).filter(Boolean);
+  return {s:s, pct:pct, level:level, order:order, flags:flags};
+}
+
+// ---------- вопросы ----------
+function renderQ(){
+  var i = st.idx;
+  $('count').textContent = (i+1) + ' из ' + Q.length;
+  $('barfill').style.width = (i/Q.length*100) + '%';
+  $('qtext').textContent = Q[i][1];
+  var box = $('opts'); box.innerHTML = '';
+  ANS.forEach(function(o){
+    var b = document.createElement('button');
+    b.className = 'opt' + (st.answers[i]===o[1] ? ' sel' : '');
+    b.textContent = o[0];
+    b.onclick = function(){ pick(o[1], b); };
+    box.appendChild(b);
+  });
+}
+var busy = false;
+function pick(v, el){
+  if(busy) return; busy = true;
+  el.classList.add('sel');
+  st.answers[st.idx] = v;
+  setTimeout(function(){
+    busy = false;
+    if(st.idx < Q.length-1){ st.idx++; save(); renderQ(); window.scrollTo(0,0); }
+    else { st.done = true; save(); $('barfill').style.width = '100%'; show('s-calc'); setTimeout(renderRes, 1800); }
+  }, 220);
+}
+
+// ---------- результат ----------
+function esc(t){ var d = document.createElement('div'); d.textContent = t; return d.innerHTML; }
+function list(arr, cls){ return '<ul' + (cls ? ' class="'+cls+'"' : '') + '>' + arr.map(function(x){ return '<li>'+esc(x)+'</li>'; }).join('') + '</ul>'; }
+function marked(k){
+  var yes = [], some = [];
+  Q.forEach(function(q,i){ if(q[0]===k){ if(st.answers[i]===2) yes.push(q[1]); else if(st.answers[i]===1) some.push(q[1]); } });
+  return yes.length ? yes : some;
+}
+function scenarioHTML(k, label){
+  var r = R[k], m = marked(k);
+  return '<div class="kicker">' + label + '</div>' +
+    '<h2>' + r.name + '</h2><div class="slogan">«' + r.slogan + '»</div>' +
+    '<p>' + r.core + '</p>' +
+    (m.length ? '<h3>Вы отметили</h3>' + list(m, 'marked') : '') +
+    '<h3>Что он у вас забирает</h3><p>' + r.take + '</p>' +
+    '<h3>Из какой травмы растет</h3><div class="trauma"><p><b>Травма ' + r.trauma + '.</b> ' + r.origin + '</p></div>' +
+    '<h3>С чего начать сегодня</h3>' + list(r.steps, 'steps');
+}
+function renderRes(){
+  var c = calc(st.answers), lv = LEVELS[c.level], w = c.order[0];
+  $('v-title').textContent = lv.title;
+  $('v-text').textContent = lv.text;
+  $('c-main').innerHTML = scenarioHTML(w, 'Ваш ведущий сценарий');
+  var sec = c.order[1];
+  if(c.s[sec] > 0 && c.s[w] - c.s[sec] <= 1){
+    $('c-second').style.display = 'block';
+    $('c-second').innerHTML = scenarioHTML(sec, 'И почти так же сильно');
+  } else $('c-second').style.display = 'none';
+  if(c.flags.length){ $('c-flag').style.display = 'block'; $('flag-list').innerHTML = c.flags.map(function(t){ return '<li>'+esc(t)+'</li>'; }).join(''); }
+  else $('c-flag').style.display = 'none';
+  var ch = $('chart'); ch.innerHTML = '';
+  c.order.forEach(function(k){
+    var p = Math.round(c.s[k]/6*100);
+    var row = document.createElement('div'); row.className = 'row' + (k===w ? ' main' : '');
+    row.innerHTML = '<div class="lbl"><span>' + R[k].name + '</span><b>' + p + '%</b></div><div class="track"><i data-w="'+p+'"></i></div>';
+    ch.appendChild(row);
+  });
+  $('cta').href = ANKETA + '&utm_content=' + UTM_KEY[w] + '_' + LEVEL_KEY[c.level] + '&utm_term=' + encodeURIComponent(SRC);
+  show('s-res');
+  var n = 0, step = function(){ n = Math.min(c.pct, n + Math.max(1, Math.round(c.pct/40))); $('v-pct').textContent = n; if(n < c.pct) requestAnimationFrame(step); };
+  $('v-pct').textContent = 0; requestAnimationFrame(step);
+  setTimeout(function(){
+    $('pin').style.left = 'calc(' + Math.min(c.pct, 99) + '% - 2px)';
+    document.querySelectorAll('.track i').forEach(function(e){ e.style.width = e.dataset.w + '%'; });
+  }, 120);
+  sendStats(c, w);
+}
+
+// ---------- статистика ----------
+function sendStats(c, w){
+  if(!STATS_WEBHOOK || st.sent) return;
+  var data = {session_id: st.sid, src: SRC,
+    result: '[отношения] ' + c.pct + '% ' + LEVEL_KEY[c.level] + ', ' + R[w].name + ' (травма ' + R[w].trauma + ')',
+    scores: c.s, answers: st.answers};
+  try{
+    fetch(STATS_WEBHOOK, {method:'POST', mode:'no-cors', headers:{'Content-Type':'text/plain;charset=utf-8'}, body: JSON.stringify(data)});
+    st.sent = true; save();
+  }catch(e){}
+}
+function markCta(){
+  if(!STATS_WEBHOOK) return;
+  try{ navigator.sendBeacon(STATS_WEBHOOK, new Blob([JSON.stringify({session_id: st.sid, mark_cta:'да'})], {type:'text/plain;charset=utf-8'})); }catch(e){}
+}
+$('cta').addEventListener('click', markCta);
+$('cta-tg').addEventListener('click', markCta);
+
+// ---------- кнопки ----------
+$('start').onclick = function(){ st.started = true; save(); show('s-q'); renderQ(); };
+$('back').onclick = function(){ if(st.idx > 0){ st.idx--; save(); renderQ(); } else { show('s-cover'); } };
+$('again').onclick = function(){ st = fresh(true); save(); show('s-q'); renderQ(); };
+$('share').onclick = function(){
+  var url = location.origin + location.pathname;
+  var data = {title:'Насколько здоровы ваши отношения', text:'Прошла тест психолога Галины Юсифовой. Попробуйте:', url:url};
+  if(navigator.share){ navigator.share(data).catch(function(){}); return; }
+  var done = function(){ var t = $('toast'); t.classList.add('on'); setTimeout(function(){ t.classList.remove('on'); }, 1800); };
+  if(navigator.clipboard){ navigator.clipboard.writeText(url).then(done, done); }
+  else { var ta = document.createElement('textarea'); ta.value = url; document.body.appendChild(ta); ta.select(); try{ document.execCommand('copy'); }catch(e){} ta.remove(); done(); }
+};
+
+// ---------- старт ----------
+if(st.done && st.answers.length===Q.length){ renderRes(); }
+else if(st.started){ show('s-q'); renderQ(); }
+else { show('s-cover'); }
+</script>
+</body>
+</html>
